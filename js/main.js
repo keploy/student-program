@@ -434,3 +434,10 @@ email.addEventListener("focus", () => {
 email.addEventListener("blur", () => {
   email.placeholder = "Enter email address";
 });
+let newsletter = document.getElementById("newsletter");
+newsletter.addEventListener("focus", () => {
+  newsletter.placeholder = "";
+});
+newsletter.addEventListener("blur", () => {
+  newsletter.placeholder = "Enter email address";
+});
